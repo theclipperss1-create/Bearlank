@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://gilank-dev.github.io/Bearlank/sitemap.xml
