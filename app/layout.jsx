@@ -3,6 +3,7 @@ import { Footer } from '../components/footer';
 import { Header } from '../components/header';
 
 export const metadata = {
+    metadataBase: new URL('https://gilank-dev.github.io/Bearlank/'),
     title: {
         template: '%s | Bearlank',
         default: 'Bearlank — Project Lab by Gilank'
@@ -36,6 +37,30 @@ export default function RootLayout({ children }) {
             <head>
                 <link rel="icon" href="/favicon.svg" sizes="any" />
                 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{
+                        __html: JSON.stringify({
+                            '@context': 'https://schema.org',
+                            '@graph': [
+                                {
+                                    '@type': 'WebSite',
+                                    '@id': 'https://gilank-dev.github.io/Bearlank/#website',
+                                    url: 'https://gilank-dev.github.io/Bearlank/',
+                                    name: 'Bearlank',
+                                    inLanguage: 'id-ID'
+                                },
+                                {
+                                    '@type': 'AboutPage',
+                                    url: 'https://gilank-dev.github.io/Bearlank/',
+                                    name: 'Bearlank — Project Lab by Gilank',
+                                    description: 'Eksperimen web, tools, dan aplikasi kecil oleh Gilank (Lankdev).',
+                                    inLanguage: 'id-ID'
+                                }
+                            ]
+                        })
+                    }}
+                />
             </head>
             <body className="antialiased text-white bg-blue-900">
                 <div className="flex flex-col min-h-screen px-6 bg-noise sm:px-12">
