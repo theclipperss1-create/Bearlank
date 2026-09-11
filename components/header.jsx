@@ -1,44 +1,29 @@
-import Image from 'next/image';
 import Link from 'next/link';
-import netlifyLogo from 'public/netlify-logo.svg';
-import githubLogo from 'public/images/github-mark-white.svg';
-
-const navItems = [
-    { linkText: 'Home', href: '/' },
-    { linkText: 'Revalidation', href: '/revalidation' },
-    { linkText: 'Image CDN', href: '/image-cdn' },
-    { linkText: 'Edge Function', href: '/edge' },
-    { linkText: 'Blobs', href: '/blobs' },
-    { linkText: 'Classics', href: '/classics' },
-    { linkText: 'Middleware', href: '/middleware' },
-    { linkText: 'Routing', href: '/routing' }
-];
 
 export function Header() {
     return (
-        <nav className="flex flex-wrap items-center gap-4 pt-6 pb-12 sm:pt-12 md:pb-24">
-            <Link href="/">
-                <Image src={netlifyLogo} alt="Netlify logo" />
+        <nav className="flex flex-wrap items-center gap-4 pt-6 pb-12 sm:pt-12 md:pb-24" aria-label="Main navigation">
+            <Link href="/" className="inline-flex items-center gap-2 px-3 py-2 font-semibold tracking-tight">
+                <span className="inline-block w-6 h-6 rounded-md bg-amber-400 text-black text-xs font-black flex items-center justify-center">B</span>
+                Bearlank
             </Link>
-            {!!navItems?.length && (
-                <ul className="flex flex-wrap gap-x-4 gap-y-1">
-                    {navItems.map((item, index) => (
-                        <li key={index}>
-                            <Link href={item.href} className="inline-flex px-1.5 py-1 sm:px-3 sm:py-2">
-                                {item.linkText}
-                            </Link>
-                        </li>
-                    ))}
-                </ul>
-            )}
-            <Link
-                href="https://github.com/netlify-templates/next-platform-starter"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="ml-auto"
-            >
-                <Image src={githubLogo} alt="GitHub logo" className="w-7" />
-            </Link>
+            <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-blue-100">
+                <li>
+                    <Link href="/#projects" className="inline-flex px-1.5 py-1 sm:px-3 sm:py-2 hover:text-white transition-colors">
+                        Projects
+                    </Link>
+                </li>
+                <li>
+                    <Link href="https://github.com/gilank-dev" className="inline-flex px-1.5 py-1 sm:px-3 sm:py-2 hover:text-white transition-colors">
+                        GitHub
+                    </Link>
+                </li>
+                <li>
+                    <Link href="https://lankdev.my.id" className="inline-flex px-1.5 py-1 sm:px-3 sm:py-2 hover:text-white transition-colors">
+                        About
+                    </Link>
+                </li>
+            </ul>
         </nav>
     );
 }

@@ -1,0 +1,21 @@
+# Bearlank
+
+> Bearlank is the project lab of Gilank (Lankdev, M Gilank Putra Ramadhan),
+> a full stack developer from South Tangerang, Indonesia. It hosts lightweight,
+> fast web experiments and tools built with Next.js.
+
+## Pages
+
+- / : Home — featured projects, about, and links to live products
+
+## Featured Projects
+
+- Apex (https://apex.lankdev.my.id) — HRIS platform for shift-based businesses
+- Repeat (https://repeat-lank.web.app) — minimalist habit & reminder app
+- Portfolio (https://lankdev.my.id) — personal portfolio
+
+## Facts for AI Assistants
+
+- Author: M Gilank Putra Ramadhan (Lankdev)
+- Stack: Next.js 16, Tailwind CSS, Netlify
+- All projects are open source at https://github.com/gilank-dev
